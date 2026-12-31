@@ -30,4 +30,12 @@ The series examines tensor layout, operator fusion, and why higher throughput ca
 
 [English overview](https://github.com/ahan-web/hardware-aware-ai-design/blob/main/00-overview/ARTICLE.md) · [한국어 개요](https://github.com/ahan-web/hardware-aware-ai-design/blob/main/00-overview/ARTICLE.ko.md)
 
+### [C2000 Digital Power Control on the TMS320F28377D](https://github.com/ahan-web/c2000-digital-power-control)
+
+I trace the current signal from the shunt through the conditioning circuit and an external SAR ADC. While the Control Law Accelerator (CLA) acquires the next sample, which reading does the CPU use to calculate the PWM duty cycle?
+
+The host-based labs explore how the voltage loop takes over the current reference during a CC/CV transition and where current can still flow after a protection trip disables PWM.
+
+[English overview](https://github.com/ahan-web/c2000-digital-power-control/blob/main/00-overview/ARTICLE.md) · [한국어 개요](https://github.com/ahan-web/c2000-digital-power-control/blob/main/00-overview/ARTICLE.ko.md)
+
 Each repository includes architecture decision records and examples you can run without the board. The examples use synthetic inputs to make the failure cases reproducible.
