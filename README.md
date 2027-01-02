@@ -48,6 +48,14 @@ The series also covers ThreadX, sensor communication, and the memory and clock d
 
 [English overview](https://github.com/ahan-web/stm32n6-embedded-ai-architecture/blob/main/00-overview/ARTICLE.md) · [한국어 개요](https://github.com/ahan-web/stm32n6-embedded-ai-architecture/blob/main/00-overview/ARTICLE.ko.md)
 
+### [Cortex-M3 Code Size & Timing Lab (STM32F103)](https://github.com/ahan-web/cortex-m3-code-size-lab)
+
+I use linker maps and disassembly to trace how changes in C and Thumb assembly affect Flash and SRAM usage.
+
+In Lab 18, fusing two INT8 preprocessing passes removed a 1,024-byte intermediate array. The linker maps show static SRAM usage falling from **2,616 to 1,592 bytes**. The fused code matched the reference output for all 327,680 synthetic input pairs in host tests and Cortex-M3 emulation.
+
+[English overview](https://github.com/ahan-web/cortex-m3-code-size-lab/blob/main/00-overview/ARTICLE.md) · [한국어 개요](https://github.com/ahan-web/cortex-m3-code-size-lab/blob/main/00-overview/ARTICLE.ko.md)
+
 ### [C2000 Digital Power Control on the TMS320F28377D](https://github.com/ahan-web/c2000-digital-power-control)
 
 I trace the current signal from the shunt through the conditioning circuit and an external SAR ADC. While the Control Law Accelerator (CLA) acquires the next sample, which reading does the CPU use to calculate the PWM duty cycle?
